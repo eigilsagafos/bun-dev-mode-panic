@@ -1,0 +1,13 @@
+{
+  "name": "@bun-react-template/package-a",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "module": "index.ts",
+  "dependencies": {
+    "sharp": "0.34.4"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
